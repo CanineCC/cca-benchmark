@@ -1,6 +1,6 @@
 # The CCA noise-measurement protocol
 
-**Version 3.0, adopted 17 December 2026.** This is the frozen method by which CCA measures its own — or
+**Version 3.0.1, adopted 17 December 2026.** This is the frozen method by which CCA measures its own — or
 any tool's — false alarms and recall. It is fixed *before* any measured run, so no methodological choice can be made
 after seeing a number we like.
 
@@ -108,8 +108,10 @@ FA/KLoC(t, H, L, S) = ───────────────────�
   decided **false**. f_d / n_d is the **judged-false share** of the stratum. It is an intermediate quantity: it is
   published in the run's data so the arithmetic can be replayed, and **never as a headline**.
 - **lines_r** — the lines of the product's own code in repository *r* at the measured commit: non-blank,
-  non-comment lines of the source files the scan analysed, excluding files the scan classified as vendored or
-  generated. The counter and its version are pre-registered (§4.1) and every repository's count is published.
+  non-comment lines of the source files the scan analysed, excluding test code and files the scan classified as
+  vendored or generated. A comment line is one that holds only comment (line, block, nested and documentation
+  comments); text inside a string or other literal is code, whatever it looks like. The counter is `code-lines/1`;
+  the counter and its version are pre-registered (§4.1) and every repository's count is published.
   **Each repository counts once**, whichever language or dimension is being reported, and a repository with no
   finding at all still counts in the denominator.
 
@@ -621,6 +623,9 @@ published beside both; this version sets no recall floor.
 method** — until then, the target and this method are the whole claim.
 
 ## 12. Version history
+
+**3.0.1 — clarification, no change of measure** *(17 December 2026)*. §2.1 states that test code is outside lines_r,
+what a comment line is, and names the counter, `code-lines/1`. No run had been recorded under 3.0.
 
 **3.0 — the published figures, the definition of a false alarm, and the judging.** *(17 December 2026.)*
 
