@@ -1,89 +1,169 @@
-repo,id,dimension,language,class
-example/synthetic-repo-00@deadbeef,F1,D5,csharp,valid
-example/synthetic-repo-00@deadbeef,F2,D32,csharp,valid
-example/synthetic-repo-00@deadbeef,F3,D31,csharp,valid
-example/synthetic-repo-00@deadbeef,F4,D14,csharp,valid
-example/synthetic-repo-00@deadbeef,F5,D2,csharp,valid
-example/synthetic-repo-01@deadbeef,F6,D1,go,valid
-example/synthetic-repo-01@deadbeef,F7,D18,go,valid
-example/synthetic-repo-01@deadbeef,F8,D15,go,valid
-example/synthetic-repo-01@deadbeef,F9,D7,go,valid
-example/synthetic-repo-01@deadbeef,F10,D2,go,false-positive
-example/synthetic-repo-01@deadbeef,F11,D35,go,valid
-example/synthetic-repo-01@deadbeef,F12,D25,go,valid
-example/synthetic-repo-02@deadbeef,F13,D28,rust,valid
-example/synthetic-repo-02@deadbeef,F14,D34,rust,valid
-example/synthetic-repo-02@deadbeef,F15,D29,rust,valid
-example/synthetic-repo-02@deadbeef,F16,D23,rust,opinion-not-fact
-example/synthetic-repo-02@deadbeef,F17,D15,rust,valid
-example/synthetic-repo-02@deadbeef,F18,D19,rust,valid
-example/synthetic-repo-02@deadbeef,F19,D36,rust,shape-irrelevant
-example/synthetic-repo-02@deadbeef,F20,D12,rust,false-positive
-example/synthetic-repo-02@deadbeef,F21,D19,rust,valid
-example/synthetic-repo-03@deadbeef,F22,D33,python,valid
-example/synthetic-repo-03@deadbeef,F23,D33,python,shape-irrelevant
-example/synthetic-repo-03@deadbeef,F24,D13,python,valid
-example/synthetic-repo-03@deadbeef,F25,D38,python,valid
-example/synthetic-repo-04@deadbeef,F26,D33,java,valid
-example/synthetic-repo-04@deadbeef,F27,D3,java,valid
-example/synthetic-repo-04@deadbeef,F28,D26,java,valid
-example/synthetic-repo-04@deadbeef,F29,D12,java,valid
-example/synthetic-repo-04@deadbeef,F30,D24,java,valid
-example/synthetic-repo-04@deadbeef,F31,D33,java,valid
-example/synthetic-repo-04@deadbeef,F32,D11,java,valid
-example/synthetic-repo-05@deadbeef,F33,D24,csharp,valid
-example/synthetic-repo-05@deadbeef,F34,D2,csharp,valid
-example/synthetic-repo-05@deadbeef,F35,D20,csharp,valid
-example/synthetic-repo-05@deadbeef,F36,D40,csharp,valid
-example/synthetic-repo-05@deadbeef,F37,D26,csharp,valid
-example/synthetic-repo-05@deadbeef,F38,D11,csharp,valid
-example/synthetic-repo-05@deadbeef,F39,D1,csharp,valid
-example/synthetic-repo-05@deadbeef,F40,D35,csharp,valid
-example/synthetic-repo-06@deadbeef,F41,D33,go,valid
-example/synthetic-repo-06@deadbeef,F42,D37,go,valid
-example/synthetic-repo-06@deadbeef,F43,D18,go,valid
-example/synthetic-repo-06@deadbeef,F44,D39,go,valid
-example/synthetic-repo-06@deadbeef,F45,D25,go,false-positive
-example/synthetic-repo-06@deadbeef,F46,D33,go,valid
-example/synthetic-repo-06@deadbeef,F47,D34,go,valid
-example/synthetic-repo-06@deadbeef,F48,D14,go,valid
-example/synthetic-repo-07@deadbeef,F49,D24,rust,shape-irrelevant
-example/synthetic-repo-07@deadbeef,F50,D13,rust,valid
-example/synthetic-repo-07@deadbeef,F51,D32,rust,shape-irrelevant
-example/synthetic-repo-07@deadbeef,F52,D27,rust,valid
-example/synthetic-repo-07@deadbeef,F53,D35,rust,valid
-example/synthetic-repo-07@deadbeef,F54,D40,rust,valid
-example/synthetic-repo-07@deadbeef,F55,D39,rust,valid
-example/synthetic-repo-08@deadbeef,F56,D41,python,valid
-example/synthetic-repo-08@deadbeef,F57,D38,python,valid
-example/synthetic-repo-08@deadbeef,F58,D6,python,valid
-example/synthetic-repo-08@deadbeef,F59,D17,python,valid
-example/synthetic-repo-09@deadbeef,F60,D5,java,valid
-example/synthetic-repo-09@deadbeef,F61,D2,java,valid
-example/synthetic-repo-09@deadbeef,F62,D18,java,valid
-example/synthetic-repo-09@deadbeef,F63,D8,java,valid
-example/synthetic-repo-10@deadbeef,F64,D19,csharp,valid
-example/synthetic-repo-10@deadbeef,F65,D11,csharp,valid
-example/synthetic-repo-10@deadbeef,F66,D11,csharp,valid
-example/synthetic-repo-10@deadbeef,F67,D42,csharp,valid
-example/synthetic-repo-10@deadbeef,F68,D30,csharp,valid
-example/synthetic-repo-10@deadbeef,F69,D32,csharp,valid
-example/synthetic-repo-10@deadbeef,F70,D2,csharp,valid
-example/synthetic-repo-10@deadbeef,F71,D22,csharp,valid
-example/synthetic-repo-11@deadbeef,F72,D17,go,valid
-example/synthetic-repo-11@deadbeef,F73,D33,go,valid
-example/synthetic-repo-11@deadbeef,F74,D2,go,shape-irrelevant
-example/synthetic-repo-11@deadbeef,F75,D26,go,valid
-example/synthetic-repo-11@deadbeef,F76,D11,go,valid
-example/synthetic-repo-11@deadbeef,F77,D33,go,valid
-example/synthetic-repo-11@deadbeef,F78,D35,go,valid
-example/synthetic-repo-12@deadbeef,F79,D15,rust,shape-irrelevant
-example/synthetic-repo-12@deadbeef,F80,D2,rust,valid
-example/synthetic-repo-12@deadbeef,F81,D37,rust,valid
-example/synthetic-repo-12@deadbeef,F82,D41,rust,valid
-example/synthetic-repo-12@deadbeef,F83,D20,rust,valid
-example/synthetic-repo-13@deadbeef,F84,D20,python,false-positive
-example/synthetic-repo-13@deadbeef,F85,D5,python,valid
-example/synthetic-repo-13@deadbeef,F86,D20,python,valid
-example/synthetic-repo-13@deadbeef,F87,D27,python,valid
-example/synthetic-repo-13@deadbeef,F88,D9,python,valid
+repo,language,dimension,scope,id,site,verdict,judges,counted_judges,disproof
+example/synthetic-csharp-05@deadbeef,csharp,D1,scored,D1-csharp-05-5,src/File17.x:312,true,5,5,
+example/synthetic-csharp-06@deadbeef,csharp,D1,scored,D1-csharp-06-6,src/File40.x:212,true,5,5,
+example/synthetic-csharp-05@deadbeef,csharp,D1,scored,D1-csharp-05-6,src/File16.x:23,true,5,5,
+example/synthetic-csharp-10@deadbeef,csharp,D1,scored,D1-csharp-10-4,src/File11.x:142,true,5,5,
+example/synthetic-csharp-08@deadbeef,csharp,D1,scored,D1-csharp-08-0,src/File39.x:140,true,5,5,
+example/synthetic-csharp-06@deadbeef,csharp,D1,scored,D1-csharp-06-4,src/File24.x:306,true,5,5,
+example/synthetic-csharp-07@deadbeef,csharp,D1,scored,D1-csharp-07-0,src/File23.x:134,true,5,5,
+example/synthetic-csharp-05@deadbeef,csharp,D1,scored,D1-csharp-05-1,src/File35.x:13,true,5,5,
+example/synthetic-csharp-10@deadbeef,csharp,D1,scored,D1-csharp-10-2,src/File16.x:128,true,5,5,
+example/synthetic-csharp-06@deadbeef,csharp,D1,scored,D1-csharp-06-2,src/File13.x:393,true,5,5,
+example/synthetic-csharp-06@deadbeef,csharp,D1,scored,D1-csharp-06-3,src/File22.x:142,true,5,5,
+example/synthetic-csharp-05@deadbeef,csharp,D1,scored,D1-csharp-05-7,src/File33.x:394,true,5,5,
+example/synthetic-csharp-05@deadbeef,csharp,D1,scored,D1-csharp-05-2,src/File39.x:249,uncertain,5,5,
+example/synthetic-csharp-06@deadbeef,csharp,D1,scored,D1-csharp-06-5,src/File38.x:385,true,5,5,
+example/synthetic-csharp-01@deadbeef,csharp,D2,scored,D2-csharp-01-0,src/File12.x:344,true,5,5,
+example/synthetic-csharp-07@deadbeef,csharp,D2,scored,D2-csharp-07-0,src/File7.x:365,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-08@deadbeef,csharp,D2,scored,D2-csharp-08-9,src/File31.x:331,true,5,5,
+example/synthetic-csharp-07@deadbeef,csharp,D2,scored,D2-csharp-07-9,src/File20.x:105,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-07@deadbeef,csharp,D2,scored,D2-csharp-07-5,src/File24.x:327,true,5,5,
+example/synthetic-csharp-07@deadbeef,csharp,D2,scored,D2-csharp-07-4,src/File28.x:233,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-11@deadbeef,csharp,D2,scored,D2-csharp-11-1,src/File18.x:234,true,5,5,
+example/synthetic-csharp-09@deadbeef,csharp,D2,scored,D2-csharp-09-3,src/File15.x:54,true,5,5,
+example/synthetic-csharp-11@deadbeef,csharp,D2,scored,D2-csharp-11-6,src/File14.x:216,true,5,5,
+example/synthetic-csharp-09@deadbeef,csharp,D2,scored,D2-csharp-09-2,src/File39.x:34,true,5,5,
+example/synthetic-csharp-07@deadbeef,csharp,D2,scored,D2-csharp-07-6,src/File24.x:345,true,5,5,
+example/synthetic-csharp-08@deadbeef,csharp,D2,scored,D2-csharp-08-7,src/File8.x:385,true,5,5,
+example/synthetic-csharp-03@deadbeef,csharp,D2,scored,D2-csharp-03-2,src/File36.x:6,true,5,5,
+example/synthetic-csharp-08@deadbeef,csharp,D2,scored,D2-csharp-08-3,src/File37.x:300,true,5,5,
+example/synthetic-csharp-05@deadbeef,csharp,D3,scored,D3-csharp-05-8,src/File13.x:174,true,5,5,
+example/synthetic-csharp-10@deadbeef,csharp,D3,scored,D3-csharp-10-4,src/File11.x:228,true,5,5,
+example/synthetic-csharp-05@deadbeef,csharp,D3,scored,D3-csharp-05-2,src/File31.x:38,true,5,5,
+example/synthetic-csharp-01@deadbeef,csharp,D3,scored,D3-csharp-01-10,src/File4.x:85,true,5,5,
+example/synthetic-csharp-05@deadbeef,csharp,D3,scored,D3-csharp-05-4,src/File2.x:311,uncertain,5,5,
+example/synthetic-csharp-10@deadbeef,csharp,D3,scored,D3-csharp-10-3,src/File34.x:238,true,5,5,
+example/synthetic-csharp-08@deadbeef,csharp,D3,scored,D3-csharp-08-2,src/File28.x:357,true,5,5,
+example/synthetic-csharp-10@deadbeef,csharp,D3,scored,D3-csharp-10-6,src/File6.x:63,true,5,5,
+example/synthetic-csharp-07@deadbeef,csharp,D3,scored,D3-csharp-07-0,src/File11.x:142,true,5,5,
+example/synthetic-csharp-01@deadbeef,csharp,D3,scored,D3-csharp-01-1,src/File15.x:338,true,5,5,
+example/synthetic-csharp-03@deadbeef,csharp,D3,scored,D3-csharp-03-0,src/File32.x:40,true,5,5,
+example/synthetic-csharp-01@deadbeef,csharp,D3,scored,D3-csharp-01-5,src/File25.x:370,true,5,5,
+example/synthetic-csharp-05@deadbeef,csharp,D3,scored,D3-csharp-05-5,src/File33.x:188,true,5,5,
+example/synthetic-csharp-01@deadbeef,csharp,D3,scored,D3-csharp-01-12,src/File19.x:28,true,5,5,
+example/synthetic-csharp-10@deadbeef,csharp,D4,scored,D4-csharp-10-12,src/File33.x:172,true,5,5,
+example/synthetic-csharp-10@deadbeef,csharp,D4,scored,D4-csharp-10-8,src/File38.x:204,true,5,5,
+example/synthetic-csharp-10@deadbeef,csharp,D4,scored,D4-csharp-10-3,src/File38.x:368,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-07@deadbeef,csharp,D4,scored,D4-csharp-07-10,src/File8.x:174,true,5,5,
+example/synthetic-csharp-07@deadbeef,csharp,D4,scored,D4-csharp-07-2,src/File13.x:367,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-08@deadbeef,csharp,D4,scored,D4-csharp-08-0,src/File1.x:149,true,5,5,
+example/synthetic-csharp-07@deadbeef,csharp,D4,scored,D4-csharp-07-5,src/File14.x:399,true,5,5,
+example/synthetic-csharp-01@deadbeef,csharp,D4,scored,D4-csharp-01-2,src/File14.x:15,true,5,5,
+example/synthetic-csharp-04@deadbeef,csharp,D4,scored,D4-csharp-04-3,src/File38.x:361,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-05@deadbeef,csharp,D4,scored,D4-csharp-05-0,src/File21.x:127,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-10@deadbeef,csharp,D4,scored,D4-csharp-10-0,src/File13.x:114,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-01@deadbeef,csharp,D4,scored,D4-csharp-01-1,src/File5.x:218,unjudged,5,3,
+example/synthetic-csharp-10@deadbeef,csharp,D4,scored,D4-csharp-10-5,src/File24.x:5,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-10@deadbeef,csharp,D4,scored,D4-csharp-10-1,src/File18.x:337,true,5,5,
+example/synthetic-csharp-03@deadbeef,csharp,D5,advisory,D5-csharp-03-3,src/File28.x:106,true,5,5,
+example/synthetic-csharp-07@deadbeef,csharp,D5,advisory,D5-csharp-07-1,src/File2.x:110,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-05@deadbeef,csharp,D5,advisory,D5-csharp-05-5,src/File38.x:50,true,5,5,
+example/synthetic-csharp-05@deadbeef,csharp,D5,advisory,D5-csharp-05-3,src/File30.x:123,true,5,5,
+example/synthetic-csharp-10@deadbeef,csharp,D5,advisory,D5-csharp-10-4,src/File24.x:278,true,5,5,
+example/synthetic-csharp-10@deadbeef,csharp,D5,advisory,D5-csharp-10-9,src/File40.x:167,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-10@deadbeef,csharp,D5,advisory,D5-csharp-10-2,src/File25.x:58,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-07@deadbeef,csharp,D5,advisory,D5-csharp-07-4,src/File26.x:304,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-08@deadbeef,csharp,D5,advisory,D5-csharp-08-7,src/File13.x:100,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-03@deadbeef,csharp,D5,advisory,D5-csharp-03-9,src/File28.x:39,true,5,5,
+example/synthetic-csharp-04@deadbeef,csharp,D5,advisory,D5-csharp-04-5,src/File36.x:335,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-11@deadbeef,csharp,D5,advisory,D5-csharp-11-1,src/File40.x:96,true,5,5,
+example/synthetic-csharp-05@deadbeef,csharp,D5,advisory,D5-csharp-05-1,src/File31.x:400,true,5,5,
+example/synthetic-csharp-04@deadbeef,csharp,D5,advisory,D5-csharp-04-6,src/File31.x:289,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-02@deadbeef,csharp,D6,advisory,D6-csharp-02-1,src/File8.x:284,true,5,5,
+example/synthetic-csharp-01@deadbeef,csharp,D6,advisory,D6-csharp-01-3,src/File5.x:355,true,5,5,
+example/synthetic-csharp-02@deadbeef,csharp,D6,advisory,D6-csharp-02-6,src/File11.x:400,true,5,5,
+example/synthetic-csharp-08@deadbeef,csharp,D6,advisory,D6-csharp-08-7,src/File40.x:338,true,5,5,
+example/synthetic-csharp-09@deadbeef,csharp,D6,advisory,D6-csharp-09-0,src/File5.x:38,true,5,5,
+example/synthetic-csharp-01@deadbeef,csharp,D6,advisory,D6-csharp-01-5,src/File16.x:396,true,5,5,
+example/synthetic-csharp-01@deadbeef,csharp,D6,advisory,D6-csharp-01-1,src/File32.x:272,true,5,5,
+example/synthetic-csharp-07@deadbeef,csharp,D6,advisory,D6-csharp-07-1,src/File18.x:15,true,5,5,
+example/synthetic-csharp-09@deadbeef,csharp,D6,advisory,D6-csharp-09-6,src/File26.x:200,false,5,5,SYNTHETIC: no real code
+example/synthetic-csharp-08@deadbeef,csharp,D6,advisory,D6-csharp-08-0,src/File16.x:383,true,5,5,
+example/synthetic-csharp-11@deadbeef,csharp,D6,advisory,D6-csharp-11-3,src/File24.x:372,true,5,5,
+example/synthetic-csharp-08@deadbeef,csharp,D6,advisory,D6-csharp-08-1,src/File19.x:178,true,5,5,
+example/synthetic-csharp-04@deadbeef,csharp,D6,advisory,D6-csharp-04-1,src/File5.x:267,true,5,5,
+example/synthetic-csharp-02@deadbeef,csharp,D6,advisory,D6-csharp-02-7,src/File19.x:187,true,5,5,
+example/synthetic-java-09@deadbeef,java,D1,scored,D1-java-09-7,src/File19.x:312,true,5,5,
+example/synthetic-java-09@deadbeef,java,D1,scored,D1-java-09-6,src/File20.x:3,true,5,5,
+example/synthetic-java-09@deadbeef,java,D1,scored,D1-java-09-1,src/File39.x:367,unjudged,5,3,
+example/synthetic-java-09@deadbeef,java,D1,scored,D1-java-09-8,src/File9.x:45,true,5,5,
+example/synthetic-java-04@deadbeef,java,D1,scored,D1-java-04-3,src/File2.x:200,true,5,5,
+example/synthetic-java-04@deadbeef,java,D1,scored,D1-java-04-12,src/File12.x:197,true,5,5,
+example/synthetic-java-09@deadbeef,java,D1,scored,D1-java-09-2,src/File39.x:254,true,5,5,
+example/synthetic-java-04@deadbeef,java,D1,scored,D1-java-04-11,src/File31.x:257,true,5,5,
+example/synthetic-java-09@deadbeef,java,D1,scored,D1-java-09-0,src/File26.x:54,true,5,5,
+example/synthetic-java-09@deadbeef,java,D1,scored,D1-java-09-11,src/File24.x:120,true,5,5,
+example/synthetic-java-09@deadbeef,java,D1,scored,D1-java-09-3,src/File8.x:118,true,5,5,
+example/synthetic-java-00@deadbeef,java,D1,scored,D1-java-00-0,src/File27.x:269,true,5,5,
+example/synthetic-java-04@deadbeef,java,D1,scored,D1-java-04-8,src/File28.x:153,true,5,5,
+example/synthetic-java-04@deadbeef,java,D1,scored,D1-java-04-5,src/File31.x:195,true,5,5,
+example/synthetic-java-10@deadbeef,java,D2,scored,D2-java-10-5,src/File23.x:180,true,5,5,
+example/synthetic-java-01@deadbeef,java,D2,scored,D2-java-01-1,src/File12.x:215,true,5,5,
+example/synthetic-java-07@deadbeef,java,D2,scored,D2-java-07-2,src/File30.x:338,unjudged,5,3,
+example/synthetic-java-10@deadbeef,java,D2,scored,D2-java-10-1,src/File24.x:12,true,5,5,
+example/synthetic-java-01@deadbeef,java,D2,scored,D2-java-01-3,src/File2.x:135,true,5,5,
+example/synthetic-java-01@deadbeef,java,D2,scored,D2-java-01-11,src/File15.x:254,true,5,5,
+example/synthetic-java-06@deadbeef,java,D2,scored,D2-java-06-1,src/File4.x:123,true,5,5,
+example/synthetic-java-10@deadbeef,java,D2,scored,D2-java-10-11,src/File31.x:166,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-01@deadbeef,java,D2,scored,D2-java-01-4,src/File6.x:183,true,5,5,
+example/synthetic-java-09@deadbeef,java,D2,scored,D2-java-09-0,src/File4.x:41,true,5,5,
+example/synthetic-java-08@deadbeef,java,D2,scored,D2-java-08-3,src/File36.x:317,true,5,5,
+example/synthetic-java-08@deadbeef,java,D2,scored,D2-java-08-1,src/File38.x:25,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-01@deadbeef,java,D2,scored,D2-java-01-12,src/File20.x:161,true,5,5,
+example/synthetic-java-06@deadbeef,java,D2,scored,D2-java-06-4,src/File5.x:159,true,5,5,
+example/synthetic-java-00@deadbeef,java,D3,scored,D3-java-00-2,src/File27.x:354,true,5,5,
+example/synthetic-java-03@deadbeef,java,D3,scored,D3-java-03-2,src/File28.x:90,true,5,5,
+example/synthetic-java-04@deadbeef,java,D3,scored,D3-java-04-7,src/File16.x:284,true,5,5,
+example/synthetic-java-04@deadbeef,java,D3,scored,D3-java-04-9,src/File25.x:364,true,5,5,
+example/synthetic-java-10@deadbeef,java,D3,scored,D3-java-10-3,src/File30.x:364,true,5,5,
+example/synthetic-java-04@deadbeef,java,D3,scored,D3-java-04-1,src/File37.x:312,true,5,5,
+example/synthetic-java-08@deadbeef,java,D3,scored,D3-java-08-1,src/File24.x:71,true,5,5,
+example/synthetic-java-01@deadbeef,java,D3,scored,D3-java-01-4,src/File9.x:265,true,5,5,
+example/synthetic-java-06@deadbeef,java,D3,scored,D3-java-06-4,src/File22.x:31,true,5,5,
+example/synthetic-java-04@deadbeef,java,D3,scored,D3-java-04-6,src/File27.x:333,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-04@deadbeef,java,D3,scored,D3-java-04-10,src/File20.x:99,true,5,5,
+example/synthetic-java-01@deadbeef,java,D3,scored,D3-java-01-3,src/File30.x:273,true,5,5,
+example/synthetic-java-09@deadbeef,java,D3,scored,D3-java-09-2,src/File38.x:219,true,5,5,
+example/synthetic-java-10@deadbeef,java,D3,scored,D3-java-10-6,src/File8.x:345,true,5,5,
+example/synthetic-java-06@deadbeef,java,D4,scored,D4-java-06-3,src/File18.x:217,true,5,5,
+example/synthetic-java-08@deadbeef,java,D4,scored,D4-java-08-12,src/File1.x:222,true,5,5,
+example/synthetic-java-02@deadbeef,java,D4,scored,D4-java-02-1,src/File1.x:373,true,5,5,
+example/synthetic-java-01@deadbeef,java,D4,scored,D4-java-01-1,src/File4.x:353,true,5,5,
+example/synthetic-java-01@deadbeef,java,D4,scored,D4-java-01-0,src/File24.x:400,uncertain,5,5,
+example/synthetic-java-06@deadbeef,java,D4,scored,D4-java-06-0,src/File2.x:78,true,5,5,
+example/synthetic-java-08@deadbeef,java,D4,scored,D4-java-08-1,src/File16.x:279,true,5,5,
+example/synthetic-java-02@deadbeef,java,D4,scored,D4-java-02-6,src/File4.x:125,true,5,5,
+example/synthetic-java-02@deadbeef,java,D4,scored,D4-java-02-9,src/File17.x:52,true,5,5,
+example/synthetic-java-08@deadbeef,java,D4,scored,D4-java-08-0,src/File40.x:163,true,5,5,
+example/synthetic-java-06@deadbeef,java,D4,scored,D4-java-06-5,src/File33.x:22,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-08@deadbeef,java,D4,scored,D4-java-08-3,src/File14.x:302,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-09@deadbeef,java,D4,scored,D4-java-09-2,src/File20.x:349,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-04@deadbeef,java,D4,scored,D4-java-04-2,src/File31.x:8,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-03@deadbeef,java,D5,advisory,D5-java-03-1,src/File22.x:289,true,5,5,
+example/synthetic-java-02@deadbeef,java,D5,advisory,D5-java-02-0,src/File37.x:85,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-10@deadbeef,java,D5,advisory,D5-java-10-7,src/File31.x:331,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-10@deadbeef,java,D5,advisory,D5-java-10-6,src/File9.x:50,true,5,5,
+example/synthetic-java-09@deadbeef,java,D5,advisory,D5-java-09-0,src/File25.x:290,true,5,5,
+example/synthetic-java-06@deadbeef,java,D5,advisory,D5-java-06-3,src/File12.x:354,true,5,5,
+example/synthetic-java-10@deadbeef,java,D5,advisory,D5-java-10-9,src/File26.x:314,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-10@deadbeef,java,D5,advisory,D5-java-10-8,src/File5.x:153,true,5,5,
+example/synthetic-java-10@deadbeef,java,D5,advisory,D5-java-10-3,src/File20.x:10,true,5,5,
+example/synthetic-java-10@deadbeef,java,D5,advisory,D5-java-10-4,src/File33.x:178,true,5,5,
+example/synthetic-java-04@deadbeef,java,D5,advisory,D5-java-04-7,src/File34.x:128,true,5,5,
+example/synthetic-java-03@deadbeef,java,D5,advisory,D5-java-03-0,src/File15.x:237,unjudged,5,3,
+example/synthetic-java-04@deadbeef,java,D5,advisory,D5-java-04-5,src/File32.x:163,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-04@deadbeef,java,D5,advisory,D5-java-04-8,src/File21.x:249,true,5,5,
+example/synthetic-java-05@deadbeef,java,D6,advisory,D6-java-05-11,src/File11.x:238,true,5,5,
+example/synthetic-java-09@deadbeef,java,D6,advisory,D6-java-09-12,src/File14.x:154,true,5,5,
+example/synthetic-java-06@deadbeef,java,D6,advisory,D6-java-06-1,src/File3.x:87,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-09@deadbeef,java,D6,advisory,D6-java-09-8,src/File12.x:297,true,5,5,
+example/synthetic-java-07@deadbeef,java,D6,advisory,D6-java-07-2,src/File10.x:161,true,5,5,
+example/synthetic-java-09@deadbeef,java,D6,advisory,D6-java-09-6,src/File3.x:161,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-05@deadbeef,java,D6,advisory,D6-java-05-4,src/File21.x:270,false,5,5,SYNTHETIC: no real code
+example/synthetic-java-09@deadbeef,java,D6,advisory,D6-java-09-10,src/File4.x:332,unjudged,5,3,
+example/synthetic-java-05@deadbeef,java,D6,advisory,D6-java-05-1,src/File11.x:151,true,5,5,
+example/synthetic-java-00@deadbeef,java,D6,advisory,D6-java-00-1,src/File39.x:264,true,5,5,
+example/synthetic-java-00@deadbeef,java,D6,advisory,D6-java-00-0,src/File19.x:102,true,5,5,
+example/synthetic-java-07@deadbeef,java,D6,advisory,D6-java-07-1,src/File22.x:167,unjudged,5,3,
+example/synthetic-java-07@deadbeef,java,D6,advisory,D6-java-07-0,src/File13.x:381,true,5,5,
+example/synthetic-java-03@deadbeef,java,D6,advisory,D6-java-03-0,src/File14.x:331,false,5,5,SYNTHETIC: no real code

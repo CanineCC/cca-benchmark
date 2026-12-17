@@ -1,46 +1,122 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/CanineCC/cca-benchmark/tools/verdicts.schema.json",
-  "title": "CCA benchmark — per-finding verdicts",
-  "description": "One record per audited finding. A published run ships one of these per tool; noise_stats.py recomputes the number from it. CSV form uses the same column names as these properties.",
+  "title": "CCA benchmark (METHOD.md 3.0) — per-unit verdicts, and the files published beside them",
+  "description": "A published run ships, per tool, verdicts.csv (this schema's items), population.csv, cases.csv and audit.csv, and once per run lines.csv ($defs). CSV form uses the property names as column names. noise_stats.py recomputes every published figure from them.",
   "type": "array",
   "items": {
     "type": "object",
     "additionalProperties": true,
-    "required": ["repo", "class"],
+    "required": ["repo", "language", "dimension", "scope", "id", "verdict"],
     "properties": {
       "repo": {
         "type": "string",
-        "description": "The repository the finding is in — the cluster the primary (bootstrap) interval resamples over. Use a stable identifier, e.g. owner/name@<sha>."
-      },
-      "class": {
-        "type": "string",
-        "enum": ["valid", "false-positive", "opinion-not-fact", "redundant", "shape-irrelevant"],
-        "description": "The five-class taxonomy verdict (METHOD.md §1). noise = the four non-valid classes."
-      },
-      "id": {
-        "type": "string",
-        "description": "The finding's stable id within its report."
-      },
-      "dimension": {
-        "type": "string",
-        "description": "The scoring dimension the finding belongs to (e.g. D3, D34)."
+        "description": "The drawn repository the unit is in, as owner/name@<measured sha> — the cluster the primary (bootstrap) interval resamples over. Must appear in lines.csv."
       },
       "language": {
         "type": "string",
-        "description": "The finding's primary language, for the per-language breakdown."
+        "description": "The language the repository was drawn for (G1). With dimension it names the unit's stratum."
       },
-      "rater": {
+      "dimension": {
         "type": "string",
-        "description": "Who produced this verdict: the pinned machine judge id, or an anonymised human rater id (e.g. rater-A / rater-B). A published run carries both machine and human verdicts."
+        "description": "The dimension whose finding this unit is (e.g. D13)."
+      },
+      "scope": {
+        "type": "string",
+        "enum": ["scored", "advisory"],
+        "description": "The dimension's scope in force for the run (METHOD.md §3). One scope per dimension per run."
+      },
+      "id": {
+        "type": "string",
+        "description": "The finding's stable fingerprint within its report."
+      },
+      "site": {
+        "type": "string",
+        "description": "The cited site, file:line (or file:start-end). A finding naming several sites is one unit per site (METHOD.md §1.2)."
+      },
+      "rank": {
+        "type": "string",
+        "description": "The unit's SHA-256 sampler hash within its stratum (METHOD.md §4 G2), so the sample can be re-derived from the seed."
+      },
+      "verdict": {
+        "type": "string",
+        "enum": ["false", "true", "uncertain", "unjudged"],
+        "description": "The panel's verdict (METHOD.md §4 G2). uncertain counts as true; unjudged leaves the sample and counts toward the 5 % void ceiling."
+      },
+      "judges": {
+        "type": "integer",
+        "description": "Judges asked (five)."
+      },
+      "counted_judges": {
+        "type": "integer",
+        "description": "Judges counted: answered every item and got every control in the batch right."
+      },
+      "votes_false": { "type": "integer", "description": "Counted judges that answered false with a disproof." },
+      "votes_true": { "type": "integer", "description": "Counted judges that answered true (a false without a disproof is read as true)." },
+      "disproof": {
+        "type": "string",
+        "description": "For a false verdict: the concrete disproof (file, line, mechanism) the judges stated."
       },
       "evidence_defect": {
         "type": "boolean",
-        "description": "The finding is right in substance but wrong in coordinates (still valid; increments a separately-published evidence-defect rate). Never folded into the noise ratio."
+        "description": "Right in substance, wrong in coordinates; the verdict stays true. Published as a separate count, never folded into the figure."
       },
-      "reason": {
+      "model": {
         "type": "string",
-        "description": "The concrete basis for the verdict (file/line/mechanism checked)."
+        "description": "The judges' model id and version."
+      }
+    }
+  },
+  "$defs": {
+    "population": {
+      "description": "population.csv: the units the tool published, per drawn repository and dimension, at the measured commit. Every unit counts, sampled or not.",
+      "type": "object",
+      "required": ["repo", "language", "dimension", "scope", "units"],
+      "properties": {
+        "repo": { "type": "string" },
+        "language": { "type": "string" },
+        "dimension": { "type": "string" },
+        "scope": { "type": "string", "enum": ["scored", "advisory"] },
+        "units": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "lines": {
+      "description": "lines.csv: every drawn repository once, with the lines of the product's own code at the measured commit (METHOD.md §2.1), whether or not the tool found anything there.",
+      "type": "object",
+      "required": ["repo", "language", "lines"],
+      "properties": {
+        "repo": { "type": "string" },
+        "language": { "type": "string" },
+        "lines": { "type": "integer", "minimum": 0 },
+        "counter": { "type": "string", "description": "The line counter and its version." }
+      }
+    },
+    "case": {
+      "description": "cases.csv: one row per (known-answer case, dimension the tool maps to its concept). A case no rule of the tool answers has one row with an empty dimension and scope and found 0; it is missed in both scopes.",
+      "type": "object",
+      "required": ["case", "unit", "language", "arm", "found"],
+      "properties": {
+        "case": { "type": "string", "description": "The case's id in its source." },
+        "unit": { "type": "string", "description": "The repository or application the case sits in — the recall bootstrap's cluster." },
+        "source": { "type": "string", "description": "The source and its pinned version (METHOD.md §4 G3b)." },
+        "concept": { "type": "string" },
+        "language": { "type": "string" },
+        "arm": { "type": "string", "enum": ["blind", "development"] },
+        "dimension": { "type": "string" },
+        "scope": { "type": "string", "enum": ["scored", "advisory", ""] },
+        "found": { "type": "integer", "enum": [0, 1] },
+        "finding": { "type": "string", "description": "The fingerprint of the finding that matched, when found." }
+      }
+    },
+    "audit": {
+      "description": "audit.csv: the published random audit of panel verdicts (METHOD.md §4 G2).",
+      "type": "object",
+      "required": ["id", "panel", "auditor"],
+      "properties": {
+        "id": { "type": "string" },
+        "panel": { "type": "string", "enum": ["false", "true", "uncertain"] },
+        "auditor": { "type": "string", "enum": ["false", "true"] },
+        "reason": { "type": "string" }
       }
     }
   }
